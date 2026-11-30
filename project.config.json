@@ -1,0 +1,17 @@
+{
+  "packageName": "@xyb-community/tsc-workbench",
+  "title": "小结硬宝 · 结节性硬化症工作台 (TscPal)",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/xfb-workbench",
+  "description": "面向结节性硬化症（TSC）患者及家属的癫痫发作日记、mTOR 抑制剂治疗核对与多器官年度监测事实梳理工作台，不输出诊断或处置判断",
+  "slug": "tsc",
+  "targetUsers": "TSC 患者及家属、神经科/肾内科/皮肤科/眼科随访医生与临床药师",
+  "scenario": "婴儿痉挛与癫痫发作日记、依维莫司/西罗莫司血药浓度谷值与口腔溃疡等不良反应记录、肾血管平滑肌脂肪瘤（AML）与 SEGA 影像年度监测及就诊准备",
+  "completion": "完成 7 个以上核心指标与 3 条治疗泳道追踪、双合成患者切换、临床试验健康受试者硬性排除及视觉双门禁验收",
+  "coreFlow": [
+    "发作日记与 EEG/影像客观要素记录（婴儿痉挛、局灶发作频次，仅记录事实不作诊断）",
+    "mTOR 抑制剂谷浓度、口腔黏膜炎与肾功能/血脂指标一图秀追踪及治疗泳道管理",
+    "肾 AML 出血急症与致畸/疫苗用药安全红线提示及年度多器官监测矩阵"
+  ],
+  "layoutMode": "business-first",
+  "businessWidth": 0.62
+}

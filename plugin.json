@@ -1,0 +1,11 @@
+{
+  "name": "tsc-workbench",
+  "packageName": "@xyb-community/tsc-workbench",
+  "version": "0.1.0",
+  "displayName": "小结硬宝 TscPal · 结节性硬化症工作台",
+  "pluginId": "tsc-main",
+  "apiPrefix": "tsc",
+  "entry": "./dsh/index.js",
+  "client": "./lib/client.js",
+  "issue": 195
+}

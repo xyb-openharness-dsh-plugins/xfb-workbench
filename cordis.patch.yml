@@ -1,0 +1,6 @@
+- insert:
+    - id: tsc-main
+      name: "@xyb-community/tsc-workbench"
+      # 接线前置：宿主把业务资料根目录指向 dshHomePath('tsc')
+      config:
+        root: !!js dshHomePath('tsc')
